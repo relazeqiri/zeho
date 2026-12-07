@@ -1,0 +1,83 @@
+:root {
+    --bg: #f5f3ed;
+    --text: #191919;
+    --light: #d6d3cd;
+    --line: #d9d2c8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    font-weight: 400;
+}
+
+.announcement {
+    height: 36px;
+    background-color: var(--text);
+    color: var(--light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+.navbar {
+    height: 72px;
+    background-color: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    border-bottom: 1px solid var(--line);
+}
+
+.nav-left,
+.nav-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-right {
+    justify-content: flex-end;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.nav-left .active {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.navbar .logo {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.bag {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.bag-icon {
+    font-size: 15px;
+}
+
+.navbar a:hover {
+    opacity: 0.6;
+}
