@@ -143,17 +143,20 @@ body {
     outline: none;
 }
 
-.newsletter-form button {
-    padding: 13px 25px;
-    border: none;
-    border-radius: 25px;
+.btn {
+    display: inline-block;
+    width: fit-content;
     background-color: var(--text);
     color: var(--bg);
+    text-decoration: none;
+    border: none;
+    border-radius: 25px;
+    padding: 14px 28px;
     font-size: 14px;
     cursor: pointer;
 }
 
-.newsletter-form button:hover {
+.btn:hover {
     opacity: 0.8;
 }
 
