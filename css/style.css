@@ -271,3 +271,22 @@ body {
     color: var(--muted);
     max-width: 400px;
 }
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-left {
+        padding: 40px 25px;
+    }
+
+    .hero-left h1 {
+        font-size: 42px;
+    }
+
+    .hero-right {
+        min-height: 250px;
+    }
+
+}
