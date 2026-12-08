@@ -248,3 +248,23 @@ body {
     gap: 30px;
     padding: 60px;
 }
+.hero-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.hero-left h1 {
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -2px;
+}
+
+.hero-description {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--muted);
+    max-width: 400px;
+}
