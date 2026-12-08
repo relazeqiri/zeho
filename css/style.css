@@ -290,3 +290,136 @@ body {
     }
 
 }
+.bestsellers {
+    padding: 60px 40px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.section-heading a {
+    font-size: 14px;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.section-heading a:hover {
+    text-decoration: underline;
+}
+
+
+.product-list {
+    display: flex;
+    gap: 20px;
+}
+
+.product-card {
+    flex: 1;
+    min-width: 0;
+}
+
+.product-image {
+    height: 260px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--tile);
+    border-radius: 6px;
+}
+
+.product-image img {
+    max-width: 80%;
+    max-height: 80%;
+}
+
+.product-label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: var(--bg);
+    border-radius: 15px;
+    padding: 5px 10px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.product-info {
+    padding-top: 12px;
+}
+
+.product-name {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.product-name h3 {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.product-name span {
+    font-size: 14px;
+}
+
+.product-info p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.product-info .product-shades {
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.product-button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--text);
+    border-radius: 20px;
+    background: transparent;
+    color: var(--text);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.product-button:hover {
+    background-color: var(--text);
+    color: var(--bg);
+}
+
+@media (max-width: 768px) {
+    .bestsellers {
+        padding: 40px 20px;
+    }
+
+    .product-list {
+        flex-wrap: wrap;
+    }
+
+    .product-card {
+        flex: none;
+        width: 48%;
+    }
+}
+
+@media (max-width: 480px) {
+    .product-card {
+        width: 100%;
+    }
+}
