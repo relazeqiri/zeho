@@ -6,6 +6,8 @@
     --muted: #5e5750;
     --footer-bg: #ede8e1;
     --hero-bg:#efe7e0;
+    --tile: #e8e2da;
+    --blush: #ebd3cb;
 }
 
 * {
@@ -420,6 +422,85 @@ body {
 
 @media (max-width: 480px) {
     .product-card {
+        width: 100%;
+    }
+}
+
+.shop-concern {
+    padding: 60px 40px;
+}
+
+.shop-concern h2 {
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.concern-list {
+    display: flex;
+    gap: 20px;
+}
+
+.concern-box {
+    flex: 1;
+    height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: var(--text);
+}
+
+.concern-box h3 {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.concern-box p {
+    font-size: 14px;
+    color: var(--text);
+}
+
+.concern-glow {
+    background-color: var(--blush);
+}
+
+.concern-hydration {
+    background-color: var(--tile);
+}
+
+.concern-sensitive {
+    background-color: #dcd5c9;
+}
+
+.concern-lips {
+    background-color: #e4b9b0;
+}
+
+.concern-box:hover {
+    opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+    .shop-concern {
+        padding: 40px 20px;
+    }
+
+    .concern-list {
+        flex-wrap: wrap;
+    }
+
+    .concern-box {
+        flex: none;
+        width: 48%;
+        height: 220px;
+    }
+}
+
+@media (max-width: 480px) {
+    .concern-box {
         width: 100%;
     }
 }
