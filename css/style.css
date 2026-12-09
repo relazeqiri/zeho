@@ -504,3 +504,65 @@ body {
         width: 100%;
     }
 }
+.whats-inside {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 60px 40px;
+    background-color: var(--text);
+    color: var(--bg);
+}
+
+.inside-heading {
+    flex: 1;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.ingredient-list {
+    flex: 3;
+    display: flex;
+    gap: 30px;
+}
+
+.ingredient {
+    flex: 1;
+}
+
+.ingredient h3 {
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.ingredient p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--light);
+}
+
+@media (max-width: 768px) {
+    .whats-inside {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .ingredient-list {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .ingredient {
+        flex: none;
+        width: 48%;
+    }
+}
+
+@media (max-width: 480px) {
+    .ingredient {
+        width: 100%;
+    }
+}
