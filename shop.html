@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeho - home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="announcement">
+        free delivery on orders over €30
+    </div>
+
+    <header class="navbar">
+
+        <nav class="nav-left">
+            <a href="#">home</a>
+            <a href="#">class="active">shop</a>
+            <a href="#">about</a>
+        </nav>
+
+        <a href="#" class="logo">zeho</a>
+
+        <nav class="nav-right">
+            <a href="#">login</a>
+            <a href="#">register</a>
+            <a href="#" class="bag">
+                <span class="bag-icon">▢</span>
+                bag (0)
+            </a>
+        </nav>
+
+    </header>
+    <main class="shop-page">
+
+        <aside class="shop-sidebar">
+
+            <div class="shop-title">
+                <p class="product-count">6 products</p>
+                <h1>shop all</h1>
+            </div>
+
+            <div class="filter-group">
+                <h3>category</h3>
+                <label><input type="checkbox"> skincare</label>
+                <label><input type="checkbox"> lips</label>
+                <label><input type="checkbox"> cheeks</label>
+                <label><input type="checkbox"> sets</label>
+            </div>
+
+            <div class="filter-group">
+                <h3>skin type</h3>
+                <label><input type="checkbox"> dry</label>
+                <label><input type="checkbox"> oily</label>
+                <label><input type="checkbox"> combination</label>
+                <label><input type="checkbox"> sensitive</label>
+            </div>
+
+            <div class="filter-group">
+                <h3>price</h3>
+                <label><input type="radio" name="price"> under €20</label>
+                <label><input type="radio" name="price"> €20 – €30</label>
+            </div>
+
+        </aside>
+
+        <section class="shop-products">
+
+            <div class="shop-toolbar">
+                <div class="sort">
+                    <label for="sort-products">sort by</label>
+                    <select id="sort-products">
+                        <option>featured</option>
+                        <option>price: low to high</option>
+                        <option>price: high to low</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="shop-product-list">
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="product-label">new</span>
+                        <img src="images/glow-serum.jpg" alt="glow serum bottle">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">
+                            <h3>glow serum</h3>
+                            <span>€24</span>
+                        </div>
+                        <p>a lightweight serum for a dewy finish.</p>
+                        <button type="button" class="product-button">add to bag</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="product-label">bestseller</span>
+                        <img src="images/barrier-cream.jpg" alt="barrier cream jar">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">
+                            <h3>barrier cream</h3>
+                            <span>€28</span>
+                        </div>
+                        <p>a rich daily moisturiser for calm skin.</p>
+                        <button type="button" class="product-button">add to bag</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="product-label">bestseller</span>
+                        <img src="images/lip-oil.jpg" alt="tinted lip oil">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">
+                            <h3>tinted lip oil</h3>
+                            <span>€16</span>
+                        </div>
+                        <p class="product-shades">3 shades</p>
+                        <p>sheer colour with a glossy finish.</p>
+                        <button type="button" class="product-button">add to bag</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/cloud-cleanser.jpg" alt="cloud cleanser bottle">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">
+                            <h3>cloud cleanser</h3>
+                            <span>€20</span>
+                        </div>
+                        <p>a soft gel that cleans without drying.</p>
+                        <button type="button" class="product-button">add to bag</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="product-label">new</span>
+                        <img src="images/dew-blush.jpg" alt="dew blush stick">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">
+                            <h3>dew blush</h3>
+                            <span>€18</span>
+                        </div>
+                        <p class="product-shades">3 shades</p>
+                        <p>a creamy blush stick for a natural flush.</p>
+                        <button type="button" class="product-button">add to bag</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/night-mask.jpg" alt="night mask jar">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">
+                            <h3>night mask</h3>
+                            <span>€26</span>
+                        </div>
+                        <p>an overnight mask for soft, rested skin.</p>
+                        <button type="button" class="product-button">add to bag</button>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+            <div class="newsletter">
+                <h2>join the zeho list</h2>
+                <p>new launches and early access. no spam.</p>
+
+                <label for="newsletter-email">email</label>
+                <form class="newsletter-form">
+                    <input type="email" id="newsletter-email" placeholder="your email" required>
+                    <button type="submit" class="btn">sign up</button>
+                </form>
+            </div>
+
+            <div class="footer-links">
+
+                <div class="footer-column">
+                    <h3>shop</h3>
+                    <a href="#">all products</a>
+                    <a href="#">skincare</a>
+                    <a href="#">lips</a>
+                    <a href="#">sets</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>help</h3>
+                    <a href="#">contact</a>
+                    <a href="#">shipping</a>
+                    <a href="#">returns</a>
+                    <a href="#">faq</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>follow</h3>
+                    <a href="#">instagram</a>
+                    <a href="#">tiktok</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 zeho. all rights reserved.</p>
+            <div>
+                <a href="#">privacy</a>
+                <span>·</span>
+                <a href="#">terms</a>
+            </div>
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
