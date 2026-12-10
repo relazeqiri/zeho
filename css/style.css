@@ -865,3 +865,171 @@ body {
         width: 100%;
     }
 }
+.about-intro {
+    padding: 80px 40px;
+    border-bottom: 1px solid var(--line);
+}
+
+.about-intro h1 {
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.about-intro-text {
+    max-width: 520px;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--muted);
+}
+
+.our-story {
+    display: flex;
+    min-height: 420px;
+    border-bottom: 1px solid var(--line);
+}
+
+.story-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--tile);
+}
+
+.story-image img {
+    max-width: 80%;
+    max-height: 340px;
+}
+
+.story-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+    padding: 60px;
+}
+
+.story-text h2 {
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.story-text p {
+    max-width: 420px;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--muted);
+}
+
+/* what we believe */
+
+.beliefs {
+    padding: 80px 40px;
+}
+
+.beliefs h2 {
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+.belief-list {
+    display: flex;
+    gap: 30px;
+}
+
+.belief {
+    flex: 1;
+    border-top: 1px solid var(--text);
+    padding-top: 20px;
+}
+
+.belief-number {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.belief h3 {
+    font-size: 20px;
+    font-weight: 400;
+    margin: 14px 0 10px;
+}
+
+.belief p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.say-hello {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 40px;
+    background-color: var(--blush);
+}
+
+.say-hello h2 {
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.contact-list {
+    display: flex;
+    gap: 40px;
+}
+
+.contact-label {
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.contact-item p {
+    font-size: 15px;
+    margin-top: 6px;
+}
+
+@media (max-width: 768px) {
+    .about-intro,
+    .beliefs {
+        padding: 50px 20px;
+    }
+
+    .about-intro h1 {
+        font-size: 42px;
+    }
+
+    .our-story {
+        flex-direction: column;
+    }
+
+    .story-image {
+        min-height: 300px;
+    }
+
+    .story-text {
+        padding: 40px 20px;
+    }
+
+    .belief-list {
+        flex-direction: column;
+    }
+
+    .say-hello {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px 20px;
+    }
+
+    .contact-list {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+}
