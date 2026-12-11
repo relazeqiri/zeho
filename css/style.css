@@ -62,7 +62,7 @@ body {
     font-size: 14px;
 }
 
-.nav-left .active {
+.navbar .active {
     text-decoration: underline;
     text-underline-offset: 4px;
 }
