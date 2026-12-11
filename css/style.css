@@ -1033,3 +1033,107 @@ body {
         gap: 25px;
     }
 }
+
+.form-page {
+    display: flex;
+    justify-content: center;
+    padding: 80px 20px;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--footer-bg);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 40px;
+}
+
+.form-card h1 {
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.form-description {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 28px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-field label {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.form-field input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background-color: var(--bg);
+    font-size: 14px;
+}
+
+.form-field input:focus {
+    border-color: var(--text);
+    outline: none;
+}
+
+.password-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-box input {
+    padding-right: 55px;
+}
+
+.show-password {
+    position: absolute;
+    right: 12px;
+    border: none;
+    background: none;
+    text-decoration: underline;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-options a,
+.form-switch a {
+    color: var(--text);
+}
+
+.btn-full {
+    width: 100%;
+}
+
+.form-switch {
+    text-align: center;
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 24px;
+}
