@@ -1138,3 +1138,319 @@ body {
     color: var(--muted);
     margin-top: 24px;
 }
+
+.register-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px 55px;
+}
+
+.register-card {
+    width: 320px;
+    background-color: #faf9f6;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 25px;
+}
+
+.register-card h1 {
+    font-size: 23px;
+    font-weight: 400;
+    margin-bottom: 6px;
+}
+
+.register-description {
+    font-size: 11px;
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.register-field label {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 0.5px;
+    margin-bottom: 7px;
+}
+
+.register-field input:not([type="radio"]):not([type="checkbox"]),
+.register-field select {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background-color: white;
+    font-size: 11px;
+}
+
+.register-password {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.register-password input {
+    padding-right: 40px !important;
+}
+
+.register-password button {
+    position: absolute;
+    right: 9px;
+    border: none;
+    background: none;
+    text-decoration: underline;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.register-row {
+    display: flex;
+    gap: 10px;
+}
+
+.register-row .register-field {
+    flex: 1;
+    min-width: 0;
+}
+
+.register-row input {
+    min-width: 0;
+}
+
+.register-options {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.register-options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 10px;
+    letter-spacing: 0;
+    margin-bottom: 0;
+}
+
+.register-options input {
+    margin: 0;
+}
+
+.register-terms {
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+    font-size: 10px;
+}
+
+.register-terms label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.register-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background-color: var(--text);
+    color: var(--bg);
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.register-button:hover {
+    opacity: 0.8;
+}
+
+.register-login {
+    text-align: center;
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 20px;
+}
+
+.register-login a {
+    color: var(--text);
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .register-main {
+        padding: 35px 15px;
+    }
+
+    .register-card {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+.form-page {
+    display: flex;
+    justify-content: center;
+    padding: 80px 20px;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--footer-bg);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 40px;
+}
+
+.form-card h1 {
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.form-description {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 28px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-field label {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.form-field input,
+.form-field select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background-color: var(--bg);
+    color: var(--text);
+    font-size: 14px;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+    border-color: var(--text);
+    outline: none;
+}
+
+.password-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-box input {
+    padding-right: 55px;
+}
+
+.show-password {
+    position: absolute;
+    right: 12px;
+    border: none;
+    background: none;
+    text-decoration: underline;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-options a,
+.form-switch a {
+    color: var(--text);
+}
+
+.btn-full {
+    width: 100%;
+}
+
+.form-switch {
+    text-align: center;
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 24px;
+}
+
+/* REGISTER PAGE (extra parts) */
+
+.form-card-wide {
+    max-width: 560px;
+}
+
+.form-row {
+    display: flex;
+    gap: 16px;
+}
+
+.form-row .form-field {
+    flex: 1;
+    min-width: 0;
+}
+
+.choice-group {
+    border: none;
+}
+
+.choice-group legend {
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+}
+
+.choices label,
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.terms {
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+}
+
+@media (max-width: 480px) {
+    .form-row {
+        flex-direction: column;
+    }
+
+    .form-card {
+        padding: 28px 20px;
+    }
+}
