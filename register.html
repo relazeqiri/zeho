@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeho - register</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="announcement">
+        free delivery on orders over €30
+    </div>
+
+    <header class="navbar">
+
+        <nav class="nav-right">
+            <a href="#">login</a>
+            <a href="#" class="active">register</a>
+            <a href="#" class ="bag" a>
+        </nav>
+
+        <a href="#" class="logo">zeho</a>
+
+        <nav class="nav-right">
+            <a href="#">login</a>
+            <a href="#">register</a>
+            <a href="#" class="bag">
+                <span class="bag-icon">▢</span>
+                bag (0)
+            </a>
+        </nav>
+
+    </header>
+    <main class="form-page">
+
+    <section class="form-card form-card-wide">
+
+        <h1>create your account</h1>
+        <p class="form-description">save your favourites and check out faster.</p>
+
+        <form class="form">
+
+            <div class="form-field">
+                <label for="full-name">full name</label>
+                <input type="text" id="full-name" placeholder="your name" required>
+            </div>
+
+            <div class="form-field">
+                <label for="register-email">email</label>
+                <input type="email" id="register-email" placeholder="you@email.com" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-field">
+                    <label for="register-password">password</label>
+                    <div class="password-box">
+                        <input type="password" id="register-password" placeholder="8+ characters" minlength="8" required>
+                        <button type="button" class="show-password">show</button>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label for="confirm-password">confirm password</label>
+                    <div class="password-box">
+                        <input type="password" id="confirm-password" placeholder="repeat password" required>
+                        <button type="button" class="show-password">show</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-field">
+                    <label for="phone">phone</label>
+                    <input type="tel" id="phone" placeholder="+383 4x xxx xxx" required>
+                </div>
+                <div class="form-field">
+                    <label for="birth-date">date of birth</label>
+                    <input type="date" id="birth-date" required>
+                </div>
+            </div>
+
+            <div class="form-field">
+                <label for="skin-type">skin type</label>
+                <select id="skin-type" required>
+                    <option value="">choose your skin type</option>
+                    <option>dry</option>
+                    <option>oily</option>
+                    <option>combination</option>
+                    <option>sensitive</option>
+                    <option>normal</option>
+                </select>
+            </div>
+
+            <fieldset class="choice-group">
+                <legend>preferred contact</legend>
+                <div class="choices">
+                    <label><input type="radio" name="contact" value="email" required> email</label>
+                    <label><input type="radio" name="contact" value="sms"> sms</label>
+                    <label><input type="radio" name="contact" value="phone"> phone call</label>
+                </div>
+            </fieldset>
+
+            <fieldset class="choice-group">
+                <legend>i'm interested in</legend>
+                <div class="choices">
+                    <label><input type="checkbox" name="interest" value="skincare"> skincare</label>
+                    <label><input type="checkbox" name="interest" value="makeup"> makeup</label>
+                    <label><input type="checkbox" name="interest" value="haircare"> haircare</label>
+                    <label><input type="checkbox" name="interest" value="fragrance"> fragrance</label>
+                </div>
+            </fieldset>
+
+            <label class="terms">
+                <input type="checkbox" id="terms" required>
+                i agree to the terms and privacy policy
+            </label>
+
+            <button type="submit" class="btn btn-full">create account</button>
+
+        </form>
+
+        <p class="form-switch">
+            already have an account? <a href="login.html">log in</a>
+        </p>
+
+    </section>
+
+</main>
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+            <div class="newsletter">
+                <h2>join the zeho list</h2>
+                <p>new launches and early access. no spam.</p>
+
+                <label for="newsletter-email">email</label>
+                <form class="newsletter-form">
+                    <input type="email" id="newsletter-email" placeholder="your email" required>
+                    <button type="submit" class="btn">sign up</button>
+                </form>
+            </div>
+
+            <div class="footer-links">
+
+                <div class="footer-column">
+                    <h3>shop</h3>
+                    <a href="#">all products</a>
+                    <a href="#">skincare</a>
+                    <a href="#">lips</a>
+                    <a href="#">sets</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>help</h3>
+                    <a href="#">contact</a>
+                    <a href="#">shipping</a>
+                    <a href="#">returns</a>
+                    <a href="#">faq</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>follow</h3>
+                    <a href="#">instagram</a>
+                    <a href="#">tiktok</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 zeho. all rights reserved.</p>
+            <div>
+                <a href="#">privacy</a>
+                <span>·</span>
+                <a href="#">terms</a>
+            </div>
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
