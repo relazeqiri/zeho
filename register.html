@@ -15,17 +15,17 @@
 
     <header class="navbar">
 
-        <nav class="nav-right">
-            <a href="#">login</a>
-            <a href="#" class="active">register</a>
-            <a href="#" class ="bag" a>
+        <nav class="nav-left">
+            <a href="index.html">home</a>
+            <a href="shop.html">shop</a>
+            <a href="about.html">about</a>
         </nav>
 
-        <a href="#" class="logo">zeho</a>
+        <a href="index.html" class="logo">zeho</a>
 
         <nav class="nav-right">
-            <a href="#">login</a>
-            <a href="#">register</a>
+            <a href="login.html">login</a>
+            <a href="register.html" class="active">register</a>
             <a href="#" class="bag">
                 <span class="bag-icon">▢</span>
                 bag (0)
@@ -35,98 +35,99 @@
     </header>
     <main class="form-page">
 
-    <section class="form-card form-card-wide">
+        <section class="form-card form-card-wide">
 
-        <h1>create your account</h1>
-        <p class="form-description">save your favourites and check out faster.</p>
+            <h1>create your account</h1>
+            <p class="form-description">save your favourites and check out faster.</p>
 
-        <form class="form">
+            <form class="form">
 
-            <div class="form-field">
-                <label for="full-name">full name</label>
-                <input type="text" id="full-name" placeholder="your name" required>
-            </div>
-
-            <div class="form-field">
-                <label for="register-email">email</label>
-                <input type="email" id="register-email" placeholder="you@email.com" required>
-            </div>
-
-            <div class="form-row">
                 <div class="form-field">
-                    <label for="register-password">password</label>
-                    <div class="password-box">
-                        <input type="password" id="register-password" placeholder="8+ characters" minlength="8" required>
-                        <button type="button" class="show-password">show</button>
+                    <label for="full-name">full name</label>
+                    <input type="text" id="full-name" placeholder="your name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="register-email">email</label>
+                    <input type="email" id="register-email" placeholder="you@email.com" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="register-password">password</label>
+                        <div class="password-box">
+                            <input type="password" id="register-password" placeholder="8+ characters" minlength="8"
+                                required>
+                            <button type="button" class="show-password">show</button>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="confirm-password">confirm password</label>
+                        <div class="password-box">
+                            <input type="password" id="confirm-password" placeholder="repeat password" required>
+                            <button type="button" class="show-password">show</button>
+                        </div>
                     </div>
                 </div>
-                <div class="form-field">
-                    <label for="confirm-password">confirm password</label>
-                    <div class="password-box">
-                        <input type="password" id="confirm-password" placeholder="repeat password" required>
-                        <button type="button" class="show-password">show</button>
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="phone">phone</label>
+                        <input type="tel" id="phone" placeholder="+383 4x xxx xxx" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="birth-date">date of birth</label>
+                        <input type="date" id="birth-date" required>
                     </div>
                 </div>
-            </div>
 
-            <div class="form-row">
                 <div class="form-field">
-                    <label for="phone">phone</label>
-                    <input type="tel" id="phone" placeholder="+383 4x xxx xxx" required>
+                    <label for="skin-type">skin type</label>
+                    <select id="skin-type" required>
+                        <option value="">choose your skin type</option>
+                        <option>dry</option>
+                        <option>oily</option>
+                        <option>combination</option>
+                        <option>sensitive</option>
+                        <option>normal</option>
+                    </select>
                 </div>
-                <div class="form-field">
-                    <label for="birth-date">date of birth</label>
-                    <input type="date" id="birth-date" required>
-                </div>
-            </div>
 
-            <div class="form-field">
-                <label for="skin-type">skin type</label>
-                <select id="skin-type" required>
-                    <option value="">choose your skin type</option>
-                    <option>dry</option>
-                    <option>oily</option>
-                    <option>combination</option>
-                    <option>sensitive</option>
-                    <option>normal</option>
-                </select>
-            </div>
+                <fieldset class="choice-group">
+                    <legend>preferred contact</legend>
+                    <div class="choices">
+                        <label><input type="radio" name="contact" value="email" required> email</label>
+                        <label><input type="radio" name="contact" value="sms"> sms</label>
+                        <label><input type="radio" name="contact" value="phone"> phone call</label>
+                    </div>
+                </fieldset>
 
-            <fieldset class="choice-group">
-                <legend>preferred contact</legend>
-                <div class="choices">
-                    <label><input type="radio" name="contact" value="email" required> email</label>
-                    <label><input type="radio" name="contact" value="sms"> sms</label>
-                    <label><input type="radio" name="contact" value="phone"> phone call</label>
-                </div>
-            </fieldset>
+                <fieldset class="choice-group">
+                    <legend>i'm interested in</legend>
+                    <div class="choices">
+                        <label><input type="checkbox" name="interest" value="skincare"> skincare</label>
+                        <label><input type="checkbox" name="interest" value="makeup"> makeup</label>
+                        <label><input type="checkbox" name="interest" value="haircare"> haircare</label>
+                        <label><input type="checkbox" name="interest" value="fragrance"> fragrance</label>
+                    </div>
+                </fieldset>
 
-            <fieldset class="choice-group">
-                <legend>i'm interested in</legend>
-                <div class="choices">
-                    <label><input type="checkbox" name="interest" value="skincare"> skincare</label>
-                    <label><input type="checkbox" name="interest" value="makeup"> makeup</label>
-                    <label><input type="checkbox" name="interest" value="haircare"> haircare</label>
-                    <label><input type="checkbox" name="interest" value="fragrance"> fragrance</label>
-                </div>
-            </fieldset>
+                <label class="terms">
+                    <input type="checkbox" id="terms" required>
+                    i agree to the terms and privacy policy
+                </label>
 
-            <label class="terms">
-                <input type="checkbox" id="terms" required>
-                i agree to the terms and privacy policy
-            </label>
+                <button type="submit" class="btn btn-full">create account</button>
 
-            <button type="submit" class="btn btn-full">create account</button>
+            </form>
 
-        </form>
+            <p class="form-switch">
+                already have an account? <a href="login.html">log in</a>
+            </p>
 
-        <p class="form-switch">
-            already have an account? <a href="login.html">log in</a>
-        </p>
+        </section>
 
-    </section>
-
-</main>
+    </main>
     <footer class="site-footer">
 
         <div class="footer-top">
