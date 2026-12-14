@@ -13,3 +13,17 @@ buttons.forEach(function (button) {
         }
     });
 });
+
+const confirmPassword = document.getElementById("confirm-password");
+
+if (confirmPassword) {
+    const password = document.getElementById("register-password");
+    const registerForm = document.querySelector("form.form");
+
+    registerForm.addEventListener("submit", function (event) {
+        if (password.value !== confirmPassword.value) {
+            event.preventDefault();
+            alert("passwords do not match");
+        }
+    });
+}
